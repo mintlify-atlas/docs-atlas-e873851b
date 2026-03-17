@@ -1,0 +1,183 @@
+{
+  "projectType": "saas",
+  "projectName": "WP Manager Pro",
+  "projectDescription": "An agency-ready WordPress management suite providing a single React-powered admin dashboard for plugins, themes, files, databases, users, security, maintenance, and developer tools.",
+  "theme": "maple",
+  "primaryColor": "#94cb04",
+  "lightColor": "#545454",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/dashboard",
+              "features/plugin-manager",
+              "features/theme-manager",
+              "features/file-manager",
+              "features/database-manager",
+              "features/user-manager"
+            ]
+          },
+          {
+            "group": "Site Management",
+            "pages": [
+              "features/maintenance-mode",
+              "features/debug-tools",
+              "features/image-tools",
+              "features/media-manager",
+              "features/cron-manager",
+              "features/system-info"
+            ]
+          },
+          {
+            "group": "Security",
+            "pages": [
+              "features/security-overview",
+              "features/security-login",
+              "features/security-hardening",
+              "features/security-integrity",
+              "features/security-2fa",
+              "features/security-scanner"
+            ]
+          },
+          {
+            "group": "Developer Tools",
+            "pages": [
+              "features/developer-utilities",
+              "features/code-snippets",
+              "features/redirect-manager",
+              "features/email-smtp",
+              "features/database-backup",
+              "features/audit-log"
+            ]
+          },
+          {
+            "group": "Agency Tools",
+            "pages": [
+              "features/agency-tools",
+              "features/content-tools",
+              "features/notes",
+              "features/reset-tools",
+              "features/settings-branding"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "reference/requirements",
+              "reference/building-from-source",
+              "reference/security-model",
+              "reference/faq",
+              "reference/changelog"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/dashboard",
+              "api/plugins",
+              "api/themes",
+              "api/files",
+              "api/database",
+              "api/users",
+              "api/maintenance",
+              "api/debug",
+              "api/images",
+              "api/security",
+              "api/cron",
+              "api/media",
+              "api/snippets",
+              "api/redirects",
+              "api/email",
+              "api/backup",
+              "api/audit",
+              "api/developer",
+              "api/settings",
+              "api/notes"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Plugin Manager with WP.org search, install, update, version history, and ZIP export",
+    "Theme Manager with activation, WP.org search, version history, and ZIP export",
+    "File Manager with Monaco Editor, breadcrumb navigation, and path traversal protection",
+    "Database Manager with table browser, row CRUD, search & replace, SQL runner, and SQL export",
+    "User Manager with role management, login impersonation, and username rename",
+    "Security Suite: admin URL protection, login limiter, IP blocklist, file integrity check, 2FA",
+    "Security Scanner with malware detection, vulnerability checks (WPScan), and SSL monitor",
+    "Maintenance Mode with live preview, gradient presets, countdown timer, and emoji picker",
+    "Debug Tools with wp-config.php flag toggles and error log viewer",
+    "Image Tools with WebP/AVIF conversion, thumbnail regeneration, and SVG upload sanitization",
+    "Agency Tools: mail interceptor, white-label login page, admin UI customiser, client report generator",
+    "Developer Utilities: hook explorer, REST API tester, dummy data generator, object cache browser",
+    "Cron Manager with event scheduling, custom schedules, and health monitoring",
+    "Media Manager with orphaned/unused/duplicate detection and in-place compression",
+    "Code Snippets runner for PHP, CSS, and JavaScript via Monaco Editor",
+    "Redirect Manager with wildcard support, hit counter, and CSV import/export",
+    "Database Backup with scheduled backups and protected storage directory",
+    "Audit Log tracking plugin, theme, user, and post events"
+  ],
+  "publicApiSurface": [
+    "GET /wp-json/wp-manager-pro/v1/dashboard",
+    "GET /wp-json/wp-manager-pro/v1/plugins",
+    "POST /wp-json/wp-manager-pro/v1/plugins/activate",
+    "POST /wp-json/wp-manager-pro/v1/plugins/deactivate",
+    "DELETE /wp-json/wp-manager-pro/v1/plugins/delete",
+    "POST /wp-json/wp-manager-pro/v1/plugins/install",
+    "POST /wp-json/wp-manager-pro/v1/plugins/update",
+    "GET /wp-json/wp-manager-pro/v1/themes",
+    "POST /wp-json/wp-manager-pro/v1/themes/activate",
+    "GET /wp-json/wp-manager-pro/v1/files",
+    "GET /wp-json/wp-manager-pro/v1/files/read",
+    "POST /wp-json/wp-manager-pro/v1/files/write",
+    "GET /wp-json/wp-manager-pro/v1/database/tables",
+    "POST /wp-json/wp-manager-pro/v1/database/query",
+    "POST /wp-json/wp-manager-pro/v1/database/search-replace",
+    "GET /wp-json/wp-manager-pro/v1/users",
+    "POST /wp-json/wp-manager-pro/v1/users/login-as",
+    "GET /wp-json/wp-manager-pro/v1/maintenance",
+    "POST /wp-json/wp-manager-pro/v1/maintenance/toggle",
+    "GET /wp-json/wp-manager-pro/v1/debug",
+    "POST /wp-json/wp-manager-pro/v1/debug/toggle",
+    "GET /wp-json/wp-manager-pro/v1/security/overview",
+    "POST /wp-json/wp-manager-pro/v1/security/2fa/setup",
+    "POST /wp-json/wp-manager-pro/v1/security/2fa/verify",
+    "GET /wp-json/wp-manager-pro/v1/cron/events",
+    "POST /wp-json/wp-manager-pro/v1/backup/create",
+    "GET /wp-json/wp-manager-pro/v1/snippets",
+    "POST /wp-json/wp-manager-pro/v1/snippets",
+    "GET /wp-json/wp-manager-pro/v1/redirects",
+    "GET /wp-json/wp-manager-pro/v1/developer/hooks",
+    "POST /wp-json/wp-manager-pro/v1/developer/rest-request",
+    "GET /wp-json/wp-manager-pro/v1/system",
+    "GET /wp-json/wp-manager-pro/v1/settings",
+    "POST /wp-json/wp-manager-pro/v1/settings"
+  ]
+}
